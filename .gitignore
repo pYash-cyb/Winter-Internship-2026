@@ -1,0 +1,40 @@
+# Large video recordings
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# Packet captures (remove these lines if you intentionally commit small lab captures)
+*.pcap
+*.pcapng
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE directories
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Microsoft Office temporary lock files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Secrets, keys, and local environment files
+.env
+*.pem
+*.key
+*.id_rsa
+*.pfx
+
+# Local VM images & disk files
+*.iso
+*.vmdk
+*.vdi
+*.ova
+*.ovf
