@@ -16,7 +16,7 @@ This repository contains the lab setup reports, technical notes, screenshots, an
 |---|---|---|---|
 | **Task 1** | [Cybersecurity Foundations & Lab Setup](./Task-1%20Cybersecurity%20Foundations%20&%20Lab%20Setup) | Days 1–12 (`11 Dec – 22 Dec 2026`) | Completed |
 | **Task 2** | [Network Security & Scanning](./Task-2%20Network%20Security%20&%20Scanning) | Days 13–24 (`23 Dec 2026 – 03 Jan 2027`) | Completed |
-| **Task 3** | Web Application Security | Days 25–36 (`04 Jan – 15 Jan 2027`) | Upcoming |
+| **Task 3** | [Web Application Security](./Task-3%20Web%20Application%20Security) | Days 25–36 (`04 Jan – 15 Jan 2027`) | Completed |
 | **Task 4** | Exploitation & System Security | Days 37–48 (`16 Jan – 27 Jan 2027`) | Upcoming |
 | **Task 5** | Capstone Project & Incident Response | Days 49–60 (`28 Jan – 08 Feb 2027`) | Upcoming |
 
